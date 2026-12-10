@@ -1,0 +1,16 @@
+[theme]
+base = "dark"
+primaryColor = "#4EA2F5"
+backgroundColor = "#0B1B34"
+secondaryBackgroundColor = "#142B4C"
+textColor = "#EAF2FF"
+font = "sans serif"
+showWidgetBorder = true
+showSidebarBorder = true
+chartCategoricalColors = [
+  "#4EA2F5",
+  "#46D3A5",
+  "#F4B860",
+  "#F06C6C",
+  "#A88BFA"
+]
